@@ -1,4 +1,4 @@
-FROM quay.io/containers/podman:v5.8.2
+FROM quay.io/containers/podman:v5.8.9@sha256:0ea98d05164dfe2bdb1d085379bb3f8f4f2bf14af0a8d64e95bcf221509a78be
 ARG NODE_VERSION
 RUN dnf -y update && \
 	dnf -y install \
