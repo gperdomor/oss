@@ -1,6 +1,5 @@
-import { remarkImage } from 'fumadocs-core/mdx-plugins';
+import { remarkImage, remarkNpm } from 'fumadocs-core/mdx-plugins';
 import { metaSchema, pageSchema } from 'fumadocs-core/source/schema';
-import { remarkInstall } from 'fumadocs-docgen';
 import { type DocsCollection, defineConfig, defineDocs } from 'fumadocs-mdx/config';
 import lastModified from 'fumadocs-mdx/plugins/last-modified';
 
@@ -28,6 +27,6 @@ const remarkInstallOptions = {
 export default defineConfig({
   plugins: [lastModified()],
   mdxOptions: {
-    remarkPlugins: [[remarkInstall, remarkInstallOptions], remarkImage],
+    remarkPlugins: [[remarkNpm, remarkInstallOptions], remarkImage],
   },
 });
