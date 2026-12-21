@@ -11,6 +11,7 @@
     "next": "catalog:",
     "react": "catalog:",
     "react-dom": "catalog:",
+    "takumi-js": "catalog:",
     "tailwind-merge": "catalog:"
   },
   "devDependencies": {

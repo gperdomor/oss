@@ -28,7 +28,7 @@ const nextConfig = {
       },
     ];
   },
-  serverExternalPackages: ['@takumi-rs/image-response'],
+  serverExternalPackages: ['@takumi-rs/image-response', 'takumi-js'],
   // Use this to set Nx-specific options
   // See: https://nx.dev/recipes/next/next-config-setup
   nx: {},
