@@ -40,7 +40,7 @@
     "csv-parse": "^5.6.0",
     "std-env": "3.10.0",
     "tinyexec": "1.5.1",
-    "tinyrainbow": "3.1.0"
+    "tinyrainbow": "3.2.1"
   },
   "peerDependencies": {
     "@nx/devkit": ">=18.0.0 <25.0.0",
