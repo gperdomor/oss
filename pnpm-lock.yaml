@@ -690,8 +690,8 @@ importers:
         version: 2.8.1
     devDependencies:
       '@oclif/test':
-        specifier: 4.1.20
-        version: 4.1.20(@oclif/core@4.14.0)(supports-color@8.1.1)
+        specifier: 4.2.0
+        version: 4.2.0(@oclif/core@4.14.0)(supports-color@8.1.1)
       tsx:
         specifier: 'catalog:'
         version: 4.23.1
@@ -3253,8 +3253,8 @@ packages:
     resolution: {integrity: sha512-E7l+/NTjddOi32Q9G1CWzEtuh0EwNylVHfTRlFxlZD50v1oBqBpziWh+Dzz6oAIe4ee5U7EUc7lP22aLxpW3vA==}
     engines: {node: '>=18.0.0'}
 
-  '@oclif/test@4.1.20':
-    resolution: {integrity: sha512-gvamjt80ZPDeYQlwdeXDce/zTrSDkcw5LdTqTuM1L2cyQ0bu9R7DbB4stNLBjtAX+CG0JCuJzpLbPi+Ui769uQ==}
+  '@oclif/test@4.2.0':
+    resolution: {integrity: sha512-CPNWjgtRnvLs9R2lKggIWg3wZM7TcV5LEymgnF6y9N7NkgiTF/YLo9sZR+FeIsn7b/6iffHcsdwuue0g1CGebQ==}
     engines: {node: '>=18.0.0'}
     peerDependencies:
       '@oclif/core': '>= 3.0.0'
@@ -15405,7 +15405,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@oclif/test@4.1.20(@oclif/core@4.14.0)(supports-color@8.1.1)':
+  '@oclif/test@4.2.0(@oclif/core@4.14.0)(supports-color@8.1.1)':
     dependencies:
       '@oclif/core': 4.14.0
       ansis: 3.17.0

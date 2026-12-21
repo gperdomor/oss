@@ -61,7 +61,7 @@
     "tslib": "catalog:"
   },
   "devDependencies": {
-    "@oclif/test": "4.1.20",
+    "@oclif/test": "4.2.0",
     "tsx": "catalog:"
   },
   "oclif": {
