@@ -1,32 +1,7 @@
-import {
-  CreateDependencies,
-  CreateNodes,
-  CreateNodesContext,
-  createNodesFromFiles,
-  detectPackageManager,
-  parseJson,
-  readJsonFile,
-  TargetConfiguration,
-  writeJsonFile,
-} from '@nx/devkit';
-import { getLockFileName } from '@nx/js';
+import { CreateNodes, CreateNodesContext, createNodesFromFiles, parseJson, TargetConfiguration } from '@nx/devkit';
 import { existsSync, readFileSync } from 'node:fs';
-import { workspaceDataDirectory } from 'nx/src/utils/cache-directory';
 import { dirname, join } from 'path';
 import { DEFAULT_ENGINE, DEFAULT_REGISTRY } from '../generators/configuration/constants';
-// eslint-disable-next-line @typescript-eslint/no-require-imports
-const { calculateHashForCreateNodes } = (() => {
-  // for compatibility with older versions of Nx
-  try {
-    const internal = require('@nx/devkit/internal');
-    if (internal?.calculateHashForCreateNodes) {
-      return internal;
-    }
-  } catch {
-    // ignore
-  }
-  return require('@nx/devkit/src/utils/calculate-hash-for-create-nodes');
-})();
 
 export const PLUGIN_NAME = '@nx-tools/nx-container';
 
@@ -38,31 +13,10 @@ export interface ContainerPluginOptions {
 
 type NormalizedContainerPluginOptions = Required<ContainerPluginOptions>;
 
-const cachePath = join(workspaceDataDirectory, 'container.hash');
-const targetsCache = readTargetsCache();
-
-function readTargetsCache(): Record<string, Record<string, TargetConfiguration<ContainerPluginOptions>>> {
-  return existsSync(cachePath) ? readJsonFile(cachePath) : {};
-}
-
-function writeTargetsToCache() {
-  writeJsonFile(cachePath, targetsCache);
-}
-
-export const createDependencies: CreateDependencies = () => {
-  writeTargetsToCache();
-  return [];
-};
-
 export const createNodesV2: CreateNodes<ContainerPluginOptions> = [
   '**/Dockerfile',
   async (configFiles, options, context) => {
-    return await createNodesFromFiles(
-      (configFile, options, context) => createNodesInternal(configFile, options, context),
-      configFiles,
-      options,
-      context,
-    );
+    return await createNodesFromFiles(createNodesInternal, configFiles, options ?? {}, context);
   },
 ];
 
@@ -82,18 +36,12 @@ async function createNodesInternal(
     return {};
   }
 
-  const hash = await calculateHashForCreateNodes(projectRoot, normalized, context, [
-    getLockFileName(detectPackageManager(context.workspaceRoot)),
-  ]);
-
   const projectName = buildProjectName(projectRoot, context.workspaceRoot, normalized);
-
-  targetsCache[hash] ??= buildTargets(projectRoot, normalized, projectName);
 
   return {
     projects: {
       [projectRoot]: {
-        targets: targetsCache[hash],
+        targets: buildTargets(projectRoot, normalized, projectName),
       },
     },
   };

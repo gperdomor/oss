@@ -1,5 +1,4 @@
 import { CreateNodesContext, workspaceRoot } from '@nx/devkit';
-import { calculateHashForCreateNodes } from '@nx/devkit/internal';
 import { vol } from 'memfs';
 import { createNodes, PLUGIN_NAME } from './nodes';
 
@@ -9,12 +8,6 @@ vi.mock('node:fs', async () => {
 
   // Support both `import fs from "node:fs"` and "import { readFileSync } from "node:fs"`
   return { default: memfs.fs, ...(memfs.fs as any) };
-});
-
-vi.mock('@nx/devkit/internal', () => {
-  return {
-    calculateHashForCreateNodes: vi.fn().mockResolvedValue('mock-hash'),
-  };
 });
 
 describe(`Plugin: ${PLUGIN_NAME}`, () => {
@@ -180,7 +173,6 @@ describe(`Plugin: ${PLUGIN_NAME}`, () => {
         ],
       ]
     `);
-    expect(calculateHashForCreateNodes).toHaveBeenCalled();
   });
 
   it.skip('should not create nodes if there is no project.json or package.json', async () => {
@@ -209,6 +201,5 @@ describe(`Plugin: ${PLUGIN_NAME}`, () => {
         ],
       ]
     `);
-    expect(calculateHashForCreateNodes).not.toHaveBeenCalled();
   });
 });
