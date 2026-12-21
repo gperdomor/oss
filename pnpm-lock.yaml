@@ -198,8 +198,8 @@ catalogs:
       specifier: 19.2.8
       version: 19.2.8
     tailwind-merge:
-      specifier: 3.6.0
-      version: 3.6.0
+      specifier: 3.7.3
+      version: 3.7.3
     tailwindcss:
       specifier: 4.3.5
       version: 4.3.5
@@ -425,7 +425,7 @@ importers:
         version: 19.2.8(react@19.2.8)
       tailwind-merge:
         specifier: 'catalog:'
-        version: 3.6.0
+        version: 3.7.3
     devDependencies:
       '@tailwindcss/postcss':
         specifier: 'catalog:'
@@ -468,7 +468,7 @@ importers:
         version: 19.2.8(react@19.2.8)
       tailwind-merge:
         specifier: 'catalog:'
-        version: 3.6.0
+        version: 3.7.3
     devDependencies:
       '@tailwindcss/postcss':
         specifier: 'catalog:'
@@ -505,7 +505,7 @@ importers:
         version: 19.2.8(react@19.2.8)
       tailwind-merge:
         specifier: 'catalog:'
-        version: 3.6.0
+        version: 3.7.3
     devDependencies:
       '@tailwindcss/postcss':
         specifier: 'catalog:'
@@ -11019,8 +11019,8 @@ packages:
     resolution: {integrity: sha512-0OJWD12D7XX3KUg1DYkMaTTjSTo2k/mhIYI3HlBlceXSMcJhW/1qO735fPKS5prcyjvn57Ub151vvASYXpQrEw==}
     engines: {node: '>=18'}
 
-  tailwind-merge@3.6.0:
-    resolution: {integrity: sha512-uxL7qAVQriqRQPAyK3pj66VqskWqoZ37PW94jwOTwNfq/z9oyu1V+eqrZqtR2+fCiXdYOZe/Modt8GtvqNzu+w==}
+  tailwind-merge@3.7.3:
+    resolution: {integrity: sha512-mso1nJGehpi+6B8vjy21KqSBRiH07O2gTohSaf7TjbNTYRtT8CHqKJ+6IykDEhfE8e1UpKX7Cx5WjL3QI7jbrQ==}
 
   tailwindcss@4.3.5:
     resolution: {integrity: sha512-FcQk9BuffmEHJP2G0XmB2SplU1aLTI7j07Kunk+U74Ny+XiWOtzXz9aujFZ/avntw1e2cOv/3PkgzflQ7gX2vQ==}
@@ -19912,7 +19912,7 @@ snapshots:
       rehype-raw: 7.0.0
       scroll-into-view-if-needed: 3.1.0
       shiki: 4.4.1
-      tailwind-merge: 3.6.0
+      tailwind-merge: 3.7.3
       unist-util-visit: 5.1.0
     optionalDependencies:
       '@takumi-rs/image-response': 0.73.1
@@ -24395,7 +24395,7 @@ snapshots:
 
   system-architecture@1.0.0: {}
 
-  tailwind-merge@3.6.0: {}
+  tailwind-merge@3.7.3: {}
 
   tailwindcss@4.3.5: {}
 
