@@ -29,7 +29,7 @@
   "include": [
     "../../apps/website/.next/types/**/*.ts",
     "../../dist/apps/website/.next/types/**/*.ts",
-    ".source/**/*.ts",
+    "src/.source/**/*.ts",
     "next-env.d.ts",
     "src/**/*.js",
     "src/**/*.jsx",

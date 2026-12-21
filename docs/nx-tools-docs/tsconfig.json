@@ -33,6 +33,7 @@
     "src/**/*.jsx",
     "../../docs/nx-tools-docs/.next/types/**/*.ts",
     "../../dist/docs/nx-tools-docs/.next/types/**/*.ts",
+    "src/.source/**/*.ts",
     "next-env.d.ts"
   ],
   "exclude": [
