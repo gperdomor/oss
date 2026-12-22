@@ -48,7 +48,7 @@
     "czg": "1.14.1",
     "dotenv": "17.4.2",
     "eslint": "9.39.5",
-    "eslint-config-next": "16.5.2",
+    "eslint-config-next": "16.5.3",
     "eslint-config-prettier": "10.2.0",
     "eslint-plugin-import": "2.32.0",
     "eslint-plugin-jsx-a11y": "6.10.2",
