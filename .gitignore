@@ -61,3 +61,4 @@ out
 
 # Fumadocs
 .source
+.vitest
