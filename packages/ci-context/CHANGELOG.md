@@ -1,3 +1,19 @@
+## 7.4.0 (2026-12-23)
+
+### 🚀 Features
+
+- update to nx 23.3.3 ([#1657](https://github.com/gperdomor/oss/pull/1657))
+
+### 🏡 Chore
+
+- sort package jsons and node 26 support for engines field ([dd80ec5b](https://github.com/gperdomor/oss/commit/dd80ec5b))
+- use pnpm catalog ([ff4ea35a](https://github.com/gperdomor/oss/commit/ff4ea35a))
+- update to nx 23.1.1 ([#1550](https://github.com/gperdomor/oss/pull/1550))
+
+### ❤️ Thank You
+
+- Gustavo Perdomo
+
 ## 7.3.0 (2026-06-26)
 
 ### 🏡 Chore

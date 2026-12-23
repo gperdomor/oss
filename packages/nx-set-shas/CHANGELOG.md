@@ -1,3 +1,27 @@
+## 7.4.0 (2026-12-23)
+
+### 🚀 Features
+
+- update to nx 23.3.3 ([#1657](https://github.com/gperdomor/oss/pull/1657))
+- **nx-set-shas:** revamped command logic and code organization ([#1559](https://github.com/gperdomor/oss/pull/1559))
+
+### 🩹 Fixes
+
+- **deps:** bump @oclif/plugin-help from 6.2.55 to v6.3.0 ([#1572](https://github.com/gperdomor/oss/pull/1572))
+- **deps:** bump @oclif/core from 4.13.2 to v4.14.0 ([#1571](https://github.com/gperdomor/oss/pull/1571))
+- **deps:** bump @oclif/core from 4.11.7 to v4.13.2 ([8fb18de5](https://github.com/gperdomor/oss/commit/8fb18de5))
+- **deps:** bump @oclif/plugin-help from 6.2.52 to v6.2.55 ([a2001f36](https://github.com/gperdomor/oss/commit/a2001f36))
+
+### 🏡 Chore
+
+- **deps:** bump @oclif/test from 4.1.20 to v4.2.0 ([#1638](https://github.com/gperdomor/oss/pull/1638))
+- use pnpm catalog ([ff4ea35a](https://github.com/gperdomor/oss/commit/ff4ea35a))
+- update to nx 23.1.1 ([#1550](https://github.com/gperdomor/oss/pull/1550))
+
+### ❤️ Thank You
+
+- Gustavo Perdomo
+
 ## 7.3.0 (2026-06-26)
 
 ### 🩹 Fixes

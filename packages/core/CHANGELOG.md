@@ -1,3 +1,28 @@
+## 7.4.0 (2026-12-23)
+
+### 🚀 Features
+
+- update to nx 23.3.3 ([#1657](https://github.com/gperdomor/oss/pull/1657))
+- add support for nx 24 ([#1589](https://github.com/gperdomor/oss/pull/1589))
+- **nx-set-shas:** revamped command logic and code organization ([#1559](https://github.com/gperdomor/oss/pull/1559))
+- **core:** added execSync method ([#1558](https://github.com/gperdomor/oss/pull/1558))
+
+### 🩹 Fixes
+
+- **deps:** bump tinyrainbow from 3.1.0 to v3.2.1 ([#1631](https://github.com/gperdomor/oss/pull/1631))
+- **deps:** bump tinyexec from 1.3.1 to v1.5.1 ([#1632](https://github.com/gperdomor/oss/pull/1632))
+- **deps:** bump tinyexec from 1.2.4 to v1.3.1 ([#1573](https://github.com/gperdomor/oss/pull/1573))
+
+### 🏡 Chore
+
+- use pnpm catalog ([ff4ea35a](https://github.com/gperdomor/oss/commit/ff4ea35a))
+- update to nx 23.1.1 ([#1550](https://github.com/gperdomor/oss/pull/1550))
+
+### ❤️ Thank You
+
+- Gustavo Perdomo
+- Optischa
+
 ## 7.3.0 (2026-06-26)
 
 ### 🩹 Fixes

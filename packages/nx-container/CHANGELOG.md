@@ -1,3 +1,24 @@
+## 7.4.0 (2026-12-23)
+
+### 🚀 Features
+
+- update to nx 23.3.3 ([#1657](https://github.com/gperdomor/oss/pull/1657))
+- **nx-container:** update inference tasks to work in nx 24 ([#1624](https://github.com/gperdomor/oss/pull/1624))
+- add support for nx 24 ([#1589](https://github.com/gperdomor/oss/pull/1589))
+
+### 🏡 Chore
+
+- **deps:** bump memfs from 4.64.0 to v4.80.1 ([#1581](https://github.com/gperdomor/oss/pull/1581))
+- sort package jsons and node 26 support for engines field ([dd80ec5b](https://github.com/gperdomor/oss/commit/dd80ec5b))
+- **deps:** bump memfs from 4.57.8 to v4.64.0 ([21b597ba](https://github.com/gperdomor/oss/commit/21b597ba))
+- use pnpm catalog ([ff4ea35a](https://github.com/gperdomor/oss/commit/ff4ea35a))
+- update to nx 23.1.1 ([#1550](https://github.com/gperdomor/oss/pull/1550))
+
+### ❤️ Thank You
+
+- Gustavo Perdomo
+- Optischa
+
 ## 7.3.0 (2026-06-26)
 
 ### 🩹 Fixes
