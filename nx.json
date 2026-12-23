@@ -95,7 +95,15 @@
         "projectsRelationship": "fixed"
       },
       "nx-tools": {
-        "projects": ["core", "nx-container", "nx-graphql-codegen", "nx-prisma", "nx-set-shas"],
+        "projects": [
+          "ci-context",
+          "container-metadata",
+          "core",
+          "nx-container",
+          "nx-graphql-codegen",
+          "nx-prisma",
+          "nx-set-shas"
+        ],
         "projectsRelationship": "fixed"
       }
     }
