@@ -11,7 +11,7 @@
     "preinstall": "node ./tools/scripts/preinstall.mts"
   },
   "dependencies": {
-    "@nx/devkit": "23.1.1",
+    "@nx/devkit": "23.3.3",
     "next": "catalog:",
     "prisma": "7.10.1",
     "react": "catalog:",
@@ -23,15 +23,15 @@
     "@commitlint/config-nx-scopes": "21.3.0",
     "@eslint/js": "9.39.5",
     "@next/eslint-plugin-next": "16.5.2",
-    "@nx/eslint": "23.1.1",
-    "@nx/eslint-plugin": "23.1.1",
-    "@nx/js": "23.1.1",
-    "@nx/next": "23.1.1",
-    "@nx/plugin": "23.1.1",
-    "@nx/vite": "23.1.1",
-    "@nx/vitest": "23.1.1",
-    "@nx/web": "23.1.1",
-    "@nx/workspace": "23.1.1",
+    "@nx/eslint": "23.3.3",
+    "@nx/eslint-plugin": "23.3.3",
+    "@nx/js": "23.3.3",
+    "@nx/next": "23.3.3",
+    "@nx/plugin": "23.3.3",
+    "@nx/vite": "23.3.3",
+    "@nx/vitest": "23.3.3",
+    "@nx/web": "23.3.3",
+    "@nx/workspace": "23.3.3",
     "@prisma/client": "7.10.1",
     "@swc-node/register": "1.12.1",
     "@swc/cli": "0.8.2",
@@ -43,8 +43,8 @@
     "@types/react-dom": "19.3.0",
     "@types/semver": "7.8.0",
     "@typescript/native": "npm:typescript@7.0.2",
-    "@vitest/coverage-v8": "4.1.12",
-    "@vitest/ui": "4.1.12",
+    "@vitest/coverage-v8": "5.1.2",
+    "@vitest/ui": "5.1.2",
     "czg": "1.14.1",
     "dotenv": "17.4.2",
     "eslint": "9.39.5",
@@ -58,7 +58,7 @@
     "jsdom": "27.4.0",
     "jsonc-eslint-parser": "2.4.2",
     "lefthook": "2.3.3",
-    "nx": "23.1.1",
+    "nx": "23.3.3",
     "oclif": "4.24.0",
     "postcss": "8.5.35",
     "prettier": "3.10.3",
@@ -69,14 +69,7 @@
     "verdaccio": "6.8.0",
     "vite": "8.4.4",
     "vite-plugin-dts": "4.5.4",
-    "vitest": "4.1.12"
-  },
-  "devEngines": {
-    "packageManager": {
-      "name": "pnpm",
-      "version": "^12.18.0",
-      "onFail": "download"
-    }
+    "vitest": "5.1.2"
   },
   "nx": {
     "includedScripts": [],
@@ -90,5 +83,6 @@
         }
       }
     }
-  }
+  },
+  "packageManager": "pnpm@12.30.1+sha512.d097715d3b7b03933428fe0674dbcebd8feba73d08a05d9e0280138846b4aefecf56d8bf809fca0cd7e7362f28e16cb5fdd5fcd9effd5b44269da9895d4ac7a9"
 }
