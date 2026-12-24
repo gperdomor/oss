@@ -1,5 +1,5 @@
 {
-  "name": "@org/source",
+  "name": "@oss/source",
   "version": "0.0.0",
   "private": true,
   "description": "Nx workspace for open-source packages and tools.",
