@@ -22,19 +22,19 @@
   "exports": {
     "./package.json": "./package.json",
     ".": {
-      "@org/source": "./src/index.ts",
+      "@oss/source": "./src/index.ts",
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js",
       "default": "./dist/index.js"
     },
     "./src/lib/utils/git": {
-      "@org/source": "./src/lib/utils/git.js",
+      "@oss/source": "./src/lib/utils/git.js",
       "types": "./dist/lib/utils/git.d.ts",
       "import": "./dist/lib/utils/git.js",
       "default": "./dist/lib/utils/git.js"
     },
     "./src/lib/utils/github": {
-      "@org/source": "./src/lib/utils/github.js",
+      "@oss/source": "./src/lib/utils/github.js",
       "types": "./dist/lib/utils/github.d.ts",
       "import": "./dist/lib/utils/github.js",
       "default": "./dist/lib/utils/github.js"
