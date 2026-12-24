@@ -1,3 +1,14 @@
+## 7.4.1 (2026-12-24)
+
+### 🩹 Fixes
+
+- update customConditions to prevent issues in consumers ([#1664](https://github.com/gperdomor/oss/pull/1664))
+- **core:** update csv-parse to v7 to fix vulnerabilities ([#1661](https://github.com/gperdomor/oss/pull/1661))
+
+### ❤️ Thank You
+
+- Gustavo Perdomo
+
 ## 7.4.0 (2026-12-23)
 
 ### 🚀 Features
