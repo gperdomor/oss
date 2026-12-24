@@ -611,8 +611,8 @@ importers:
         specifier: 3.10.0
         version: 3.10.0
       tinyexec:
-        specifier: 1.5.1
-        version: 1.5.1
+        specifier: 1.6.0
+        version: 1.6.0
       tinyrainbow:
         specifier: 3.2.1
         version: 3.2.1
@@ -10484,8 +10484,8 @@ packages:
     resolution: {integrity: sha512-b/8GRMdnY4cqkfCLyaFpTGIv1qwfi3oT0mWaepwT++6Z/ZrYehNfZZ2JDKVLKGhNoEkS3IIB1ELtCT0XS5DtOA==}
     engines: {node: '>=20.0.0'}
 
-  tinyexec@1.5.1:
-    resolution: {integrity: sha512-ncVVchJeBcLMSNzA59tp8kx2Z6KYoQxMexzwWxBAA5NctPBN2iJxAlfRAgIGAnnTCevY3MPO0MA2aPE070LYfw==}
+  tinyexec@1.6.0:
+    resolution: {integrity: sha512-0NVlXz0MHQ2c6UkCEgasj3w0M8hMj3KBF1Gy35yH0yJtOowfcoRj3pei9jZYJz5a4Z4MMLL/S7/5d2Tg0fX4Cw==}
     engines: {node: '>=18'}
 
   tinyglobby@0.2.17:
@@ -12399,7 +12399,7 @@ snapshots:
       '@commitlint/load': 21.3.0(@typescript/typescript6@6.0.2)
       '@commitlint/read': 21.3.0(conventional-commits-parser@7.1.2)
       '@commitlint/types': 21.3.0
-      tinyexec: 1.5.1
+      tinyexec: 1.6.0
       yargs: 18.1.0
     transitivePeerDependencies:
       - conventional-commits-filter
@@ -12473,7 +12473,7 @@ snapshots:
       '@commitlint/top-level': 21.2.0
       '@commitlint/types': 21.3.0
       '@conventional-changelog/git-client': 3.1.0(conventional-commits-parser@7.1.2)
-      tinyexec: 1.5.1
+      tinyexec: 1.6.0
     transitivePeerDependencies:
       - conventional-commits-filter
       - conventional-commits-parser
@@ -18887,7 +18887,7 @@ snapshots:
       mdast-util-to-markdown: 2.1.2
       picocolors: 1.1.1
       picomatch: 4.0.5
-      tinyexec: 1.5.1
+      tinyexec: 1.6.0
       tinyglobby: 0.2.17
       unified: 11.0.5
       unist-util-remove-position: 5.0.0
@@ -22889,7 +22889,7 @@ snapshots:
 
   tinybench@6.2.5: {}
 
-  tinyexec@1.5.1: {}
+  tinyexec@1.6.0: {}
 
   tinyglobby@0.2.17:
     dependencies:
@@ -23457,7 +23457,7 @@ snapshots:
       picomatch: 4.0.7
       std-env: 4.3.0
       tinybench: 6.2.5
-      tinyexec: 1.5.1
+      tinyexec: 1.6.0
       tinyglobby: 0.2.17
       vite: 8.4.4(@types/node@24.19.5)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.51.4)(tsx@4.23.1)(yaml@2.9.0)
       why-is-node-running: 3.2.1
