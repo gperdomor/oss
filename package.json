@@ -35,7 +35,7 @@
     "@prisma/client": "7.10.1",
     "@swc-node/register": "1.12.1",
     "@swc/cli": "0.8.2",
-    "@swc/core": "1.16.31",
+    "@swc/core": "1.16.32",
     "@swc/helpers": "0.5.24",
     "@types/mdx": "2.0.14",
     "@types/node": "24.19.5",
