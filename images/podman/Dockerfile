@@ -4,6 +4,7 @@ RUN dnf -y update && \
 	dnf -y install \
 	bash \
 	bzip2 \
+	sh \
 	curl \
 	git \
 	gnupg \
